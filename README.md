@@ -7,7 +7,7 @@ Every seed grows a new mountain range, river, forest, monastery, village and wea
 
 ![a morning in motion](docs/demo.gif)
 
-Full 58-second demo reel: render it with the command in *Gallery and demo tooling* below, or ask the author for `demo.mp4` (kept out of git).
+**[Watch the full 58-second demo reel](https://github.com/skfshashank/the-living-himalayas/releases/download/v1.0/TheLivingHimalayas-demo.mp4)** (dawn to night across five generated landscapes).
 
 > **Creative direction.** A cinematic, painterly Himalayan landscape that feels like a scene from a travel film.
 > A landscape generator, not a static mountain drawing: each generation has a different range, forest distribution,
